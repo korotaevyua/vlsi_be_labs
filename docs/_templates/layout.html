@@ -1,0 +1,11 @@
+{% extends "!layout.html" %}
+
+{% block relbar_bottom %}
+  {% if pagename in ('index',) or prev or next %}
+    <nav aria-label="Навигация по лабораторной работе" style="text-align: right; margin: 2em 0">
+      <a style="display: inline-block; padding: .5em 1em; background: #24566f; color: white; border-radius: .3em"
+         {% if next %}rel="next" href="{{ next.link|e }}">Далее → {{ next.title }}
+         {% else %}href="{{ pathto('index') }}">К содержанию{% endif %}</a>
+    </nav>
+  {% endif %}
+{% endblock %}

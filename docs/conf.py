@@ -49,3 +49,5 @@ exclude_patterns = ['_build', 'Thumbs.db', '.DS_Store']
 
 html_theme = 'alabaster'
 html_static_path = []
+
+myst_heading_anchors = 2
